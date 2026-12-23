@@ -9,7 +9,7 @@ public class ScientificCalculator {
         if (numString.charAt(ePos+1) == '+') {
             withZeroes = numString.replace("e+"," * 10^");
         } else if (numString.charAt(ePos+1) == '-') {
-            withZeroes = numString.replace("e-", "* 10^");
+            withZeroes = numString.replace("e-", "* 10^-");
         } else {
             withZeroes = numString;
         }
